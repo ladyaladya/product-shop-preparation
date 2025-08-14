@@ -1,0 +1,90 @@
+@import "partials/default/reset";
+@import "partials/default/mixins";
+@import "partials/default/variables";
+
+@import "partials/custom/header";
+@import "partials/custom/buttons";
+@import "partials/custom/filters";
+@import "partials/custom/products";
+@import "partials/custom/footer";
+@import "partials/custom/cart";
+@import "partials/custom/admin";
+
+body {
+    background: $color-surface;
+    color: $color-text;
+    letter-spacing: 0.2px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.wrapper {
+    min-height: 100%;
+    overflow: clip;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    padding: toRem(32) 0;
+
+    &>*:not(:last-child) {
+        margin-bottom: toRem(32);
+    }
+}
+
+.container {
+    max-width: toRem($containerWidth);
+    margin: 0 auto;
+    padding: 0 toRem(20);
+
+    @media (min-width: 768px) {
+        padding: 0 toRem(30);
+    }
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: toRem(28);
+    line-height: 1.2;
+    margin-bottom: toRem(20);
+
+    @media (min-width: 768px) {
+        font-size: toRem(36);
+        margin-bottom: toRem(28);
+    }
+}
+
+// Utilities
+.u-muted {
+    color: $color-muted;
+}
+
+.u-center {
+    display: grid;
+    place-items: center;
+}
+
+.u-flex {
+    display: flex;
+    gap: toRem($gap-3);
+    align-items: center;
+}
+
+.u-hidden {
+    display: none !important;
+}
+
+.u-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: toRem(20);
+    height: toRem(20);
+    padding: 0 toRem(6);
+    border-radius: toRem(12);
+    background: $color-accent;
+    color: $color-white;
+    font-size: toRem(12);
+    font-weight: 600;
+}

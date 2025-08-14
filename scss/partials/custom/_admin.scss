@@ -1,0 +1,79 @@
+@import "../default/mixins";
+@import "../default/variables";
+
+.admin {
+    @extend .container;
+    display: grid;
+    gap: toRem(36);
+    padding: toRem(24) 0 toRem(60);
+
+    &__grid {
+        display: grid;
+        gap: toRem(36);
+
+        @media (min-width: 992px) {
+            grid-template-columns: 380px 1fr;
+            align-items: start;
+        }
+    }
+
+    .panel {
+        background: $color-white;
+        border: 1px solid $color-border;
+        border-radius: $radius-md;
+        box-shadow: $shadow-sm;
+        padding: toRem(16);
+    }
+
+    .form {
+        display: grid;
+        gap: toRem(14);
+
+        &__group {
+            display: grid;
+            gap: toRem(6);
+
+            label {
+                color: $color-muted;
+                font-size: toRem(14);
+            }
+
+            input,
+            select,
+            textarea {
+                height: toRem(42);
+                padding: 0 toRem(12);
+                border: 1px solid $color-border;
+                border-radius: $radius-sm;
+                background: $color-white;
+
+                &:focus {
+                    border-color: $color-primary;
+                    box-shadow: 0 0 0 3px rgba(46, 125, 50, .15);
+                    outline: none;
+                }
+            }
+
+            textarea {
+                height: toRem(100);
+                padding: toRem(10) toRem(12);
+            }
+        }
+    }
+
+    .admin-list {
+        display: grid;
+        gap: toRem(10);
+
+        &__item {
+            display: grid;
+            gap: toRem(12);
+            grid-template-columns: 1fr auto auto;
+            align-items: center;
+            background: $color-white;
+            border: 1px solid $color-border;
+            border-radius: $radius-md;
+            padding: toRem(12);
+        }
+    }
+}

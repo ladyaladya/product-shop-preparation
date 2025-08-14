@@ -1,0 +1,87 @@
+@import "../default/mixins";
+@import "../default/variables";
+
+.header {
+    background: $color-white;
+    border-bottom: 1px solid $color-border;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    &__inner {
+        @extend .container;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: toRem(16);
+        height: toRem(64);
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: toRem(10);
+        font-weight: 800;
+        font-size: toRem(20);
+        color: $color-primary;
+
+        &__mark {
+            width: toRem(28);
+            height: toRem(28);
+            border-radius: 8px;
+            background: linear-gradient(135deg, $color-primary, #43A047);
+            box-shadow: $shadow-sm;
+        }
+    }
+
+    .nav {
+        display: flex;
+        align-items: center;
+        gap: toRem(16);
+
+        &__link {
+            padding: toRem(8) toRem(12);
+            border-radius: $radius-sm;
+            color: $color-text;
+            transition: background $tr-fast, color $tr-fast;
+
+            &:hover {
+                background: rgba(46, 125, 50, 0.08);
+                color: $color-primary;
+            }
+
+            &.is-active {
+                color: $color-primary;
+                background: rgba(46, 125, 50, 0.12);
+            }
+        }
+    }
+
+    .cart-button {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: toRem(8);
+        padding: toRem(8) toRem(12);
+        border-radius: $radius-sm;
+        background: $color-primary;
+        color: $color-white;
+        font-weight: 600;
+        box-shadow: $shadow-sm;
+        transition: transform $tr-fast, box-shadow $tr-fast;
+
+        &:hover {
+            transform: translateY(-1px);
+            box-shadow: $shadow-md;
+        }
+
+        .cart-button__badge {
+            position: absolute;
+            right: -8px;
+            top: -8px;
+            @extend .u-badge;
+            background: $color-secondary;
+            color: #2B2B2B;
+        }
+    }
+}

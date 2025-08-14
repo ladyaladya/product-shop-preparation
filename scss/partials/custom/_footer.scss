@@ -1,0 +1,19 @@
+@import "../default/mixins";
+@import "../default/variables";
+
+.footer {
+    margin-top: auto;
+    background: $color-white;
+    border-top: 1px solid $color-border;
+
+    &__inner {
+        @extend .container;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: toRem(12);
+        height: toRem(64);
+        color: $color-muted;
+        font-size: toRem(14);
+    }
+}

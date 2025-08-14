@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocerly — Кошик</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="images/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="header__inner">
+                <a class="logo" href="/">
+                    <span class="logo__mark"></span>
+                    <span>Grocer<span style="color:#FF8F00">ly</span></span>
+                </a>
+                <nav class="nav" aria-label="Основна навігація">
+                    <a class="nav__link" href="/">Магазин</a>
+                    <a class="nav__link is-active" href="/cart.html">Кошик</a>
+                    <a class="nav__link" href="/admin.html">Адмінка</a>
+                </nav>
+                <a class="cart-button" href="/cart.html" aria-label="Перейти до кошика">
+                    Кошик
+                    <span class="cart-button__badge" id="cart-badge">13</span>
+                </a>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="cart" aria-labelledby="cart-title">
+                <h1 id="cart-title" class="section-title">Ваш кошик</h1>
+
+                <div class="cart__list" id="cart-list" data-cart-list>
+                    <div class="cart__row" data-row>
+                        <div class="cart__row-image"><img
+                                src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=400&q=60"
+                                alt="Яблука"></div>
+                        <div class="cart__row-title" data-el="title">Яблука</div>
+                        <div class="cart__row-price" data-el="price">25₴</div>
+                        <div class="cart__row-qty"><input type="number" min="0" step="1" value="2"
+                                data-action="set-qty"></div>
+                        <div class="cart__row-sum" data-el="sum">50₴</div>
+                        <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                            aria-label="Видалити">×</button>
+                    </div>
+
+                    <div class="cart__row" data-row>
+                        <div class="cart__row-image"><img
+                                src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=400&q=60"
+                                alt="Хліб житній"></div>
+                        <div class="cart__row-title" data-el="title">Хліб житній</div>
+                        <div class="cart__row-price" data-el="price">28₴</div>
+                        <div class="cart__row-qty"><input type="number" min="0" step="1" value="1"
+                                data-action="set-qty"></div>
+                        <div class="cart__row-sum" data-el="sum">28₴</div>
+                        <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                            aria-label="Видалити">×</button>
+                    </div>
+
+                    <div class="cart__row" data-row>
+                        <div class="cart__row-image"><img
+                                src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400&q=60"
+                                alt="Молоко 2.5%"></div>
+                        <div class="cart__row-title" data-el="title">Молоко 2.5%</div>
+                        <div class="cart__row-price" data-el="price">39₴</div>
+                        <div class="cart__row-qty"><input type="number" min="0" step="1" value="3"
+                                data-action="set-qty"></div>
+                        <div class="cart__row-sum" data-el="sum">117₴</div>
+                        <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                            aria-label="Видалити">×</button>
+                    </div>
+
+                    <div class="cart__row" data-row>
+                        <div class="cart__row-image"><img
+                                src="https://images.unsplash.com/photo-1517959105821-eaf2591984b2?w=400&q=60"
+                                alt="Яйця курячі"></div>
+                        <div class="cart__row-title" data-el="title">Яйця курячі (10 шт)</div>
+                        <div class="cart__row-price" data-el="price">65₴</div>
+                        <div class="cart__row-qty"><input type="number" min="0" step="1" value="2"
+                                data-action="set-qty"></div>
+                        <div class="cart__row-sum" data-el="sum">130₴</div>
+                        <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                            aria-label="Видалити">×</button>
+                    </div>
+
+                    <div class="cart__row" data-row>
+                        <div class="cart__row-image"><img
+                                src="https://images.unsplash.com/photo-1604908176997-431c50f3a8f0?w=400&q=60"
+                                alt="Сир твердий"></div>
+                        <div class="cart__row-title" data-el="title">Сир твердий</div>
+                        <div class="cart__row-price" data-el="price">120₴</div>
+                        <div class="cart__row-qty"><input type="number" min="0" step="1" value="1"
+                                data-action="set-qty"></div>
+                        <div class="cart__row-sum" data-el="sum">120₴</div>
+                        <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                            aria-label="Видалити">×</button>
+                    </div>
+
+                    <div class="cart__row" data-row>
+                        <div class="cart__row-image"><img
+                                src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400&q=60"
+                                alt="Помідори"></div>
+                        <div class="cart__row-title" data-el="title">Помідори</div>
+                        <div class="cart__row-price" data-el="price">30₴</div>
+                        <div class="cart__row-qty"><input type="number" min="0" step="1" value="4"
+                                data-action="set-qty"></div>
+                        <div class="cart__row-sum" data-el="sum">120₴</div>
+                        <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                            aria-label="Видалити">×</button>
+                    </div>
+                </div>
+
+                <div id="cart-empty" class="u-muted u-center u-hidden" style="min-height:140px;">
+                    Кошик порожній. Додайте товари на <a class="nav__link" href="/" style="margin-left:6px;">головній
+                        сторінці</a>.
+                </div>
+
+                <aside class="cart__summary" aria-labelledby="summary-title">
+                    <h2 id="summary-title" class="section-title" style="font-size:1.25rem;">Підсумок</h2>
+                    <div class="summary__row"><span>Кількість товарів</span><strong id="sum-qty">13</strong></div>
+                    <div class="summary__row"><span>Сума товарів</span><strong id="sum-price">565₴</strong></div>
+                    <div class="summary__row"><span>Доставка</span><strong>Безкоштовно</strong></div>
+                    <div class="summary__row summary__row--total"><span>До сплати</span><strong
+                            id="sum-total">565₴</strong></div>
+                    <div class="u-flex" style="margin-top:10px; gap:12px;">
+                        <button class="btn btn--ghost" type="button" id="btn-clear-cart">Очистити</button>
+                        <button class="btn btn--accent" type="button" id="btn-checkout">Оформити</button>
+                    </div>
+                </aside>
+            </section>
+
+            <template id="cart-row-tpl">
+                <div class="cart__row" data-row>
+                    <div class="cart__row-image"><img src="" alt="" data-el="image"></div>
+                    <div class="cart__row-title" data-el="title">Назва товару</div>
+                    <div class="cart__row-price" data-el="price">0₴</div>
+                    <div class="cart__row-qty"><input type="number" min="0" step="1" value="1" data-action="set-qty">
+                    </div>
+                    <div class="cart__row-sum" data-el="sum">0₴</div>
+                    <button class="btn btn--danger cart__row-remove" type="button" data-action="remove"
+                        aria-label="Видалити">×</button>
+                </div>
+            </template>
+
+        </main>
+
+        <footer class="footer">
+            <div class="footer__inner">
+                <div>© 2025 Grocerly</div>
+                <div class="u-muted">Навчальний проєкт (JS Advanced)</div>
+            </div>
+        </footer>
+    </div>
+
+    <script type="module" src="scripts/cart.js"></script>
+</body>
+
+</html>

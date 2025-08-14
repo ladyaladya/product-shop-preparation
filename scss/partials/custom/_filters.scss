@@ -1,0 +1,47 @@
+@import "../default/mixins";
+@import "../default/variables";
+
+.filters {
+    @extend .container;
+    display: grid;
+    gap: toRem(16);
+    padding-top: toRem(20);
+    padding-bottom: toRem(10);
+
+    @media (min-width: 768px) {
+        grid-template-columns: 1fr 200px 220px;
+        align-items: end;
+    }
+
+    .filters__form {
+        display: flex;
+        flex-direction: column;
+        gap: toRem(16);
+    }
+
+    &__group {
+        display: grid;
+        gap: toRem(6);
+
+        label {
+            color: $color-muted;
+            font-size: toRem(14);
+        }
+
+        input,
+        select {
+            height: toRem(42);
+            padding: 0 toRem(12);
+            border: 1px solid $color-border;
+            border-radius: $radius-sm;
+            background: $color-white;
+            transition: border-color $tr-fast, box-shadow $tr-fast;
+
+            &:focus {
+                border-color: $color-primary;
+                box-shadow: 0 0 0 3px rgba(46, 125, 50, .15);
+                outline: none;
+            }
+        }
+    }
+}

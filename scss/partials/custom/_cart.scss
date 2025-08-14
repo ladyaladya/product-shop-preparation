@@ -1,0 +1,136 @@
+@import "../default/mixins";
+@import "../default/variables";
+
+.cart {
+    @extend .container;
+    padding: toRem(24) 0 toRem(60);
+    display: grid;
+    gap: toRem(24);
+
+    &__list {
+        background: $color-white;
+        border: 1px solid $color-border;
+        border-radius: $radius-md;
+        overflow: hidden;
+        box-shadow: $shadow-sm;
+    }
+
+    &__row {
+        display: grid;
+        gap: toRem(12);
+        grid-template-columns: 1fr auto auto auto;
+        align-items: center;
+        padding: toRem(14) toRem(16);
+        border-bottom: 1px solid $color-border;
+
+        &:last-child {
+            border-bottom: 0;
+        }
+
+        &-title {
+            font-weight: 600;
+        }
+
+        &-price {
+            color: $color-primary;
+            font-weight: 700;
+        }
+
+        &-qty input {
+            width: toRem(64);
+            text-align: center;
+            height: toRem(36);
+            border: 1px solid $color-border;
+            border-radius: $radius-sm;
+            background: $color-white;
+        }
+    }
+
+    &__summary {
+        margin-left: auto;
+        width: min(100%, toRem(420));
+        background: $color-white;
+        border: 1px solid $color-border;
+        border-radius: $radius-md;
+        box-shadow: $shadow-sm;
+        padding: toRem(16);
+        display: grid;
+        gap: toRem(12);
+
+        .summary__row {
+            display: flex;
+            justify-content: space-between;
+            color: $color-muted;
+
+            &--total {
+                color: $color-text;
+                font-weight: 800;
+                font-size: toRem(18);
+            }
+        }
+    }
+}
+
+.cart {
+    &__list {
+        .cart__row {
+            display: grid;
+            grid-template-columns: auto 1fr auto auto auto auto; // img | title | price | qty | sum | remove
+            gap: toRem(12);
+            align-items: center;
+            padding: toRem(12) toRem(16);
+            border-bottom: 1px solid $color-border;
+        }
+
+        .cart__row-image {
+            width: toRem(56);
+            height: toRem(56);
+            border-radius: $radius-sm;
+            overflow: hidden;
+            background: #EEF2F7;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+        }
+
+        .cart__row-title {
+            font-weight: 600;
+        }
+
+        .cart__row-price {
+            color: $color-muted;
+        }
+
+        .cart__row-qty input {
+            width: toRem(72);
+            height: toRem(36);
+            text-align: center;
+            border: 1px solid $color-border;
+            border-radius: $radius-sm;
+            background: $color-white;
+        }
+
+        .cart__row-sum {
+            font-weight: 700;
+            color: $color-primary;
+        }
+
+        .cart__row-remove {
+            justify-self: end;
+            width: toRem(36);
+            height: toRem(36);
+            border-radius: 50%;
+            padding: 0;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: toRem(18);
+            box-shadow: $shadow-sm;
+        }
+    }
+}

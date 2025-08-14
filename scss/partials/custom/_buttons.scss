@@ -1,0 +1,56 @@
+@import "../default/mixins";
+@import "../default/variables";
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: toRem(8);
+    padding: toRem(8) toRem(16);
+    border-radius: $radius-sm;
+    border: 1px solid transparent;
+    font-weight: 600;
+    transition: all $tr-fast;
+    box-shadow: $shadow-sm;
+
+    &--primary {
+        background: $color-primary;
+        color: $color-white;
+
+        &:hover {
+            filter: brightness(1.05);
+            box-shadow: $shadow-md;
+        }
+    }
+
+    &--accent {
+        background: $color-accent;
+        color: #1E1E1E;
+
+        &:hover {
+            filter: brightness(1.05);
+            box-shadow: $shadow-md;
+        }
+    }
+
+    &--ghost {
+        background: transparent;
+        color: $color-text;
+        border-color: $color-border;
+
+        &:hover {
+            background: rgba(46, 125, 50, .08);
+            color: $color-primary;
+        }
+    }
+
+    &--danger {
+        background: $color-danger;
+        color: $color-white;
+
+        &:hover {
+            filter: brightness(1.05);
+            box-shadow: $shadow-md;
+        }
+    }
+}

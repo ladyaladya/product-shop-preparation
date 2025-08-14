@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocerly — Магазин</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="images/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="header__inner">
+                <a class="logo" href="/">
+                    <span class="logo__mark"></span>
+                    <span>Grocer<span style="color:#FF8F00">ly</span></span>
+                </a>
+
+                <nav class="nav" aria-label="Основна навігація">
+                    <a class="nav__link is-active" href="/">Магазин</a>
+                    <a class="nav__link" href="/cart.html">Кошик</a>
+                    <a class="nav__link" href="/admin.html">Адмінка</a>
+                </nav>
+
+                <a class="cart-button" href="/cart.html" aria-label="Перейти до кошика">
+                    Кошик
+                    <span class="cart-button__badge" id="cart-badge">0</span>
+                </a>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="filters" aria-labelledby="filters-title">
+                <h2 id="filters-title" class="section-title" style="display:none;">Фільтри</h2>
+
+                <form id="filters-form" class="filters__form" autocomplete="off">
+                    <div class="filters__group">
+                        <label for="f-search">Пошук</label>
+                        <input id="f-search" name="search" type="text" placeholder="Назва товару..."
+                            data-filter="search" inputmode="search" />
+                    </div>
+
+                    <div class="filters__group">
+                        <label for="f-category">Категорія</label>
+                        <select id="f-category" name="category" data-filter="category">
+                            <option value="all">Усі категорії</option>
+                            <option value="Фрукти">Фрукти</option>
+                            <option value="Молочне">Молочне</option>
+                            <option value="Випічка">Випічка</option>
+                        </select>
+                    </div>
+
+                    <div class="filters__group">
+                        <label for="f-price">Діапазон ціни (₴)</label>
+                        <div class="u-flex" style="gap:12px;">
+                            <input id="f-price-min" name="priceFrom" type="number" min="0" placeholder="Від"
+                                data-filter="priceFrom" />
+                            <input id="f-price-max" name="priceTo" type="number" min="0" placeholder="До"
+                                data-filter="priceTo" />
+                        </div>
+                    </div>
+                </form>
+            </section>
+
+            <section class="products" aria-labelledby="products-title">
+                <div class="u-flex" style="justify-content:space-between; align-items:center; margin-bottom:12px;">
+                    <h2 id="products-title" class="section-title">Товари</h2>
+                    <div class="u-muted" id="products-count" aria-live="polite">Знайдено: 0</div>
+                </div>
+
+                <div class="products__grid" id="products-grid" data-products-grid>
+
+                    <article class="card" data-static-demo>
+                        <div class="card__media">
+                            <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=800&q=80"
+                                alt="Яблука" />
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Яблука</h3>
+                            <div class="card__meta">
+                                <span class="u-muted">Фрукти</span>
+                                <span class="card__price">45₴</span>
+                            </div>
+                            <div class="card__actions">
+                                <button class="btn btn--primary" type="button">Додати в кошик</button>
+                                <button class="btn btn--ghost" type="button">Детальніше</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-static-demo>
+                        <div class="card__media">
+                            <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800&q=80"
+                                alt="Молоко 2.5%" />
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Молоко 2.5%</h3>
+                            <div class="card__meta">
+                                <span class="u-muted">Молочне</span>
+                                <span class="card__price">39₴</span>
+                            </div>
+                            <div class="card__actions">
+                                <button class="btn btn--primary" type="button">Додати в кошик</button>
+                                <button class="btn btn--ghost" type="button">Детальніше</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-static-demo>
+                        <div class="card__media">
+                            <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=800&q=80"
+                                alt="Хліб житній" />
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Хліб житній</h3>
+                            <div class="card__meta">
+                                <span class="u-muted">Випічка</span>
+                                <span class="card__price">28₴</span>
+                            </div>
+                            <div class="card__actions">
+                                <button class="btn btn--primary" type="button">Додати в кошик</button>
+                                <button class="btn btn--ghost" type="button">Детальніше</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <template id="product-card-tpl">
+                    <article class="card">
+                        <div class="card__media">
+                            <img src="" alt="" data-el="image" />
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title" data-el="title"></h3>
+                            <div class="card__meta">
+                                <span class="u-muted" data-el="category"></span>
+                                <span class="card__price" data-el="price"></span>
+                            </div>
+                            <div class="card__actions">
+                                <button class="btn btn--primary" type="button" data-action="add-to-cart">Додати в
+                                    кошик</button>
+                                <button class="btn btn--ghost" type="button" data-action="details">Детальніше</button>
+                            </div>
+                        </div>
+                    </article>
+                </template>
+
+                <div id="products-empty" class="u-muted u-center u-hidden" style="min-height:120px;">
+                    Нічого не знайдено. Спробуйте змінити фільтри.
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__inner">
+                <div>© 2025 Grocerly</div>
+                <div class="u-muted">Навчальний проєкт (JS Advanced)</div>
+            </div>
+        </footer>
+    </div>
+
+    <script type="module" src="scripts/main.js"></script>
+</body>
+
+</html>
