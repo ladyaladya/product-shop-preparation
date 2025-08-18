@@ -2,7 +2,7 @@ const PRODUCTS_KEY = "grocerly_products";
 
 let products = getProducts();
 
-if (!products) {
+if (products.length == 0) {
     setInitialProducts();
     products = getProducts();
 }
