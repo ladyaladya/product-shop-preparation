@@ -4,7 +4,7 @@
         "price": 45,
         "category": "овочі",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1467020323552-36f7bf0e30e6",
+        "imageUrl": "images/products/tomatoes.jpg",
         "description": "Соковиті та солодкі помідори черрі для салатів."
     },
     {
@@ -12,7 +12,7 @@
         "price": 35,
         "category": "овочі",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1568584711271-6c929fb49b60",
+        "imageUrl": "images/products/cucumbers.jpg",
         "description": "Хрусткі свіжі огірки без гіркоти."
     },
     {
@@ -20,7 +20,7 @@
         "price": 25,
         "category": "овочі",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1611105637889-3afd7295bdbf",
+        "imageUrl": "images/products/cabbage.jpg",
         "description": "Свіжа капуста для салатів та тушкування."
     },
     {
@@ -28,7 +28,7 @@
         "price": 20,
         "category": "овочі",
         "isAvailable": false,
-        "imageUrl": "https://images.unsplash.com/photo-1590868309235-ea34bed7bd7f",
+        "imageUrl": "images/products/carrot.jpg",
         "description": "Солодка молода морква для страв та соків."
     },
     {
@@ -36,7 +36,7 @@
         "price": 55,
         "category": "овочі",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1608737637507-9aaeb9f4bf30",
+        "imageUrl": "images/products/pepper.jpg",
         "description": "Яскравий перець з насиченим смаком."
     },
     {
@@ -44,7 +44,7 @@
         "price": 18,
         "category": "овочі",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1518977676601-b53f82aba655",
+        "imageUrl": "images/products/potato.jpg",
         "description": "Молода картопля ідеальна для запікання."
     },
     {
@@ -52,7 +52,7 @@
         "price": 32,
         "category": "молочне",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1563636619-e9143da7973b",
+        "imageUrl": "images/products/milk.jpg",
         "description": "Свіже пастеризоване молоко."
     },
     {
@@ -60,7 +60,7 @@
         "price": 140,
         "category": "молочне",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d",
+        "imageUrl": "images/products/cheese-gouda.jpg",
         "description": "Ароматний твердий сир з ніжним смаком."
     },
     {
@@ -68,7 +68,7 @@
         "price": 25,
         "category": "молочне",
         "isAvailable": false,
-        "imageUrl": "https://images.unsplash.com/photo-1641196936589-7df4db18de66",
+        "imageUrl": "images/products/yogurt.jpg",
         "description": "Натуральний йогурт без доданого цукру."
     },
     {
@@ -76,7 +76,7 @@
         "price": 35,
         "category": "молочне",
         "isAvailable": true,
-        "imageUrl": "https://plus.unsplash.com/premium_photo-1664391870099-a7d4976fd8e9",
+        "imageUrl": "images/products/sour-cream.jpg",
         "description": "Сметана середньої жирності для будь-яких страв."
     },
     {
@@ -84,7 +84,7 @@
         "price": 65,
         "category": "молочне",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1603596310923-dbb12732f9c7",
+        "imageUrl": "images/products/butter.jpg",
         "description": "Натуральне вершкове масло для випічки та бутербродів."
     },
     {
@@ -92,7 +92,7 @@
         "price": 28,
         "category": "молочне",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1581868164904-77b124b80242",
+        "imageUrl": "images/products/kefir.jpg",
         "description": "Свіжий кефір для здорового травлення."
     },
     {
@@ -100,7 +100,7 @@
         "price": 15,
         "category": "напої",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1612134678926-7592c521aa52",
+        "imageUrl": "images/products/water.jpg",
         "description": "Чиста мінеральна вода без газу."
     },
     {
@@ -108,7 +108,7 @@
         "price": 48,
         "category": "напої",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd451bba",
+        "imageUrl": "images/products/orange-juice.jpg",
         "description": "Натуральний апельсиновий сік без цукру."
     },
     {
@@ -116,7 +116,7 @@
         "price": 60,
         "category": "напої",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1433891248364-3ce993ff0e92",
+        "imageUrl": "images/products/black-tea.jpg",
         "description": "Класичний чорний чай середньої міцності."
     },
     {
@@ -124,7 +124,7 @@
         "price": 120,
         "category": "напої",
         "isAvailable": true,
-        "imageUrl": "https://plus.unsplash.com/premium_photo-1675435644687-562e8042b9db",
+        "imageUrl": "images/products/coffee.jpg",
         "description": "Ароматна кава з 100% арабіки."
     },
     {
@@ -132,7 +132,7 @@
         "price": 25,
         "category": "напої",
         "isAvailable": false,
-        "imageUrl": "https://images.unsplash.com/photo-1623084921164-4a8c5c37a912",
+        "imageUrl": "images/products/lemonade.jpg",
         "description": "Свіжий лимонад з м'ятою та лимоном."
     },
     {
@@ -140,7 +140,7 @@
         "price": 55,
         "category": "напої",
         "isAvailable": true,
-        "imageUrl": "https://plus.unsplash.com/premium_photo-1731750008314-6abb0a107e69",
+        "imageUrl": "images/products/energy-drink.jpg",
         "description": "Напій для швидкого відновлення енергії."
     },
     {
@@ -148,7 +148,7 @@
         "price": 28,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1692071097529-320eb2b32292",
+        "imageUrl": "images/products/spaghetti.jpg",
         "description": "Класичні італійські спагеті з твердих сортів пшениці."
     },
     {
@@ -156,7 +156,7 @@
         "price": 40,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6",
+        "imageUrl": "images/products/rice.jpg",
         "description": "Білий довгозернистий рис для гарнірів."
     },
     {
@@ -164,7 +164,7 @@
         "price": 45,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1613758235306-69cc0a3f614d",
+        "imageUrl": "images/products/buckwheat.jpg",
         "description": "Корисна гречана крупа без домішок."
     },
     {
@@ -172,7 +172,7 @@
         "price": 35,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1610219171722-87b3f4170557",
+        "imageUrl": "images/products/sugar.jpg",
         "description": "Цукор для напоїв та випічки."
     },
     {
@@ -180,7 +180,7 @@
         "price": 28,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f",
+        "imageUrl": "images/products/flour.jpg",
         "description": "Борошно вищого ґатунку для випічки."
     },
     {
@@ -188,7 +188,7 @@
         "price": 55,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1552592074-ea7a91b851b3",
+        "imageUrl": "images/products/sunflower-oil.jpg",
         "description": "Рафінована соняшникова олія."
     },
     {
@@ -196,7 +196,7 @@
         "price": 150,
         "category": "бакалія",
         "isAvailable": false,
-        "imageUrl": "https://images.unsplash.com/photo-1471943311424-646960669fbc",
+        "imageUrl": "images/products/honey.jpg",
         "description": "Ароматний натуральний мед."
     },
     {
@@ -204,7 +204,7 @@
         "price": 12,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1634612831148-03a8550e1d52",
+        "imageUrl": "images/products/salt.jpg",
         "description": "Кам'яна харчова сіль середнього помелу."
     },
     {
@@ -212,7 +212,7 @@
         "price": 30,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://plus.unsplash.com/premium_photo-1667047165840-803e47970128",
+        "imageUrl": "images/products/corn.jpg",
         "description": "Солодка консервована кукурудза."
     },
     {
@@ -220,7 +220,7 @@
         "price": 35,
         "category": "бакалія",
         "isAvailable": true,
-        "imageUrl": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc",
+        "imageUrl": "images/products/tomato-paste.jpg",
         "description": "Натуральна томатна паста без консервантів."
     }
 ]
