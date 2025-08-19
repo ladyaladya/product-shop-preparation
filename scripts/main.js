@@ -1,57 +1,38 @@
-const PRODUCTS_KEY = "grocerly_products";
+import { cartStorageService } from "./services/cart-storage-service.js";
+import { productStorageService } from "./services/products-storage-service.js";
 
-let products = getProducts();
+let products = productStorageService.getProducts();
 
 if (products.length == 0) {
-    setInitialProducts();
-    products = getProducts();
+    productStorageService.setInitialProducts();
+    products = productStorageService.getProducts();
 }
 
 renderProducts(products);
 
 const searchFilter = document.querySelector('[data-filter="search"]');
 searchFilter.addEventListener('input', function (event) {
-    const products = getProducts();
+    const products = productStorageService.getProducts();
     const filteredProducts = products.filter(x => x.title.includes(searchFilter.value));
 
     cleanUpProducts();
     renderProducts(filteredProducts);
 });
 
-async function setInitialProducts() {
-    try {
-        const response = await fetch('/data/products.json');
-
-        if (!response.ok) {
-            throw new Error('Response not ok');
-        }
-
-        const products = await response.json();
-
-        products.forEach(product => {
-            assignIdToProduct(product);
-        });
-
-        localStorage.setItem(PRODUCTS_KEY, JSON.stringify(products));
+const productsList = document.querySelector('[data-products-grid]');
+productsList.addEventListener('click', function (event) {
+    if (!event.target.hasAttribute('data-action')) {
+        return;
     }
-    catch (error) {
-        console.error(error);
+
+    const dataAction = event.target.getAttribute('data-action');
+    if (dataAction != 'add-to-cart') {
+        return;
     }
-}
 
-function assignIdToProduct(product) {
-    const id = crypto.randomUUID();
-    product.id = id;
-}
-
-function getProducts() {
-    let products = localStorage.getItem(PRODUCTS_KEY);
-    if (!products) {
-        return [];
-    }
-    return JSON.parse(products);
-}
-
+    const productId = event.target.closest('[data-el="card"]').getAttribute('data-id');
+    cartStorageService.addToCard(productId);
+})
 
 function renderProducts(products) {
     products.forEach(product => {
@@ -70,6 +51,7 @@ function renderProduct(product) {
     clone.querySelector('[data-el="price"]').textContent = product.price;
     clone.querySelector('[data-el="image"]').alt = product.title;
     clone.querySelector('[data-el="image"]').src = product.imageUrl;
+    clone.querySelector('[data-el="card"]').setAttribute('data-id', product.id);
 
     const productsList = document.querySelector('[data-products-grid]');
     productsList.append(clone);
