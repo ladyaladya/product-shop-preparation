@@ -63,23 +63,22 @@
                                 <label for="f-category">Категорія</label>
                                 <select id="f-category" name="category" required data-field="category">
                                     <option value="" disabled selected>Оберіть категорію</option>
-                                    <option value="Фрукти">Фрукти</option>
-                                    <option value="Овочі">Овочі</option>
-                                    <option value="Молочне">Молочне</option>
-                                    <option value="Випічка">Випічка</option>
-                                    <option value="Напої">Напої</option>
+                                    <option value="овочі">Овочі</option>
+                                    <option value="молочне">Молочне</option>
+                                    <option value="бакалія">Бакалія</option>
+                                    <option value="напої">Напої</option>
                                 </select>
                             </div>
 
-                            <div class="form__group">
+                            <!-- <div class="form__group">
                                 <label for="f-stock">Кількість на складі</label>
                                 <input id="f-stock" name="inStock" type="number" min="0" step="1" required
                                     placeholder="Напр.: 25" data-field="inStock" />
-                            </div>
+                            </div> -->
 
                             <div class="form__group">
                                 <label for="f-image">Зображення (URL)</label>
-                                <input id="f-image" name="image" type="url" placeholder="https://..."
+                                <input id="f-image" name="image" type="text" placeholder="https://..."
                                     data-field="image" />
                             </div>
 
@@ -103,123 +102,11 @@
                         </div>
 
                         <div class="admin-list" id="admin-list" data-admin-list>
-                            <div class="admin-list__item">
-                                <div class="u-flex" style="gap:12px; align-items:center;">
-                                    <div
-                                        style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
-                                        <img src="images/milk.jpg" alt="Молоко 2.5%"
-                                            style="width:100%;height:100%;object-fit:cover;display:block;" />
-                                    </div>
-                                    <div>
-                                        <div style="font-weight:700;">Молоко 2.5%</div>
-                                        <div class="u-muted">Молочне • 25 шт.</div>
-                                    </div>
-                                </div>
-                                <div style="font-weight:700;color:#2E7D32;">39₴</div>
-                                <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button">Редагувати</button>
-                                    <button class="btn btn--danger" type="button">Видалити</button>
-                                </div>
-                            </div>
 
-                            <div class="admin-list__item">
-                                <div class="u-flex" style="gap:12px; align-items:center;">
-                                    <div
-                                        style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
-                                        <img src="images/bread.jpg" alt="Хліб пшеничний"
-                                            style="width:100%;height:100%;object-fit:cover;display:block;" />
-                                    </div>
-                                    <div>
-                                        <div style="font-weight:700;">Хліб пшеничний</div>
-                                        <div class="u-muted">Випічка • 40 шт.</div>
-                                    </div>
-                                </div>
-                                <div style="font-weight:700;color:#2E7D32;">25₴</div>
-                                <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button">Редагувати</button>
-                                    <button class="btn btn--danger" type="button">Видалити</button>
-                                </div>
-                            </div>
-
-                            <div class="admin-list__item">
-                                <div class="u-flex" style="gap:12px; align-items:center;">
-                                    <div
-                                        style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
-                                        <img src="images/apple.jpg" alt="Яблука червоні"
-                                            style="width:100%;height:100%;object-fit:cover;display:block;" />
-                                    </div>
-                                    <div>
-                                        <div style="font-weight:700;">Яблука червоні</div>
-                                        <div class="u-muted">Фрукти • 60 шт.</div>
-                                    </div>
-                                </div>
-                                <div style="font-weight:700;color:#2E7D32;">45₴</div>
-                                <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button">Редагувати</button>
-                                    <button class="btn btn--danger" type="button">Видалити</button>
-                                </div>
-                            </div>
-
-                            <div class="admin-list__item">
-                                <div class="u-flex" style="gap:12px; align-items:center;">
-                                    <div
-                                        style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
-                                        <img src="images/tomato.jpg" alt="Помідори свіжі"
-                                            style="width:100%;height:100%;object-fit:cover;display:block;" />
-                                    </div>
-                                    <div>
-                                        <div style="font-weight:700;">Помідори свіжі</div>
-                                        <div class="u-muted">Овочі • 50 шт.</div>
-                                    </div>
-                                </div>
-                                <div style="font-weight:700;color:#2E7D32;">55₴</div>
-                                <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button">Редагувати</button>
-                                    <button class="btn btn--danger" type="button">Видалити</button>
-                                </div>
-                            </div>
-
-                            <div class="admin-list__item">
-                                <div class="u-flex" style="gap:12px; align-items:center;">
-                                    <div
-                                        style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
-                                        <img src="images/juice.jpg" alt="Сік апельсиновий"
-                                            style="width:100%;height:100%;object-fit:cover;display:block;" />
-                                    </div>
-                                    <div>
-                                        <div style="font-weight:700;">Сік апельсиновий</div>
-                                        <div class="u-muted">Напої • 30 шт.</div>
-                                    </div>
-                                </div>
-                                <div style="font-weight:700;color:#2E7D32;">49₴</div>
-                                <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button">Редагувати</button>
-                                    <button class="btn btn--danger" type="button">Видалити</button>
-                                </div>
-                            </div>
-
-                            <div class="admin-list__item">
-                                <div class="u-flex" style="gap:12px; align-items:center;">
-                                    <div
-                                        style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
-                                        <img src="images/cheese.jpg" alt="Сир твердий"
-                                            style="width:100%;height:100%;object-fit:cover;display:block;" />
-                                    </div>
-                                    <div>
-                                        <div style="font-weight:700;">Сир твердий</div>
-                                        <div class="u-muted">Молочне • 20 шт.</div>
-                                    </div>
-                                </div>
-                                <div style="font-weight:700;color:#2E7D32;">120₴</div>
-                                <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button">Редагувати</button>
-                                    <button class="btn btn--danger" type="button">Видалити</button>
-                                </div>
-                            </div>
                         </div>
 
                         <template id="admin-item-tpl">
-                            <div class="admin-list__item" data-item>
+                            <div class="admin-list__item" data-item data-el="id">
                                 <div class="u-flex" style="gap:12px; align-items:center;">
                                     <div
                                         style="width:56px;height:56px;border-radius:8px;overflow:hidden;background:#EEF2F7;">
@@ -228,12 +115,15 @@
                                     </div>
                                     <div>
                                         <div style="font-weight:700;" data-el="title">Назва</div>
-                                        <div class="u-muted" data-el="meta">Категорія • На складі</div>
+                                        <!-- <div class="u-muted" data-el="meta">Категорія • На складі</div> -->
                                     </div>
                                 </div>
                                 <div style="font-weight:700;color:#2E7D32;" data-el="price">0₴</div>
                                 <div class="u-flex" style="gap:8px; justify-content:flex-end;">
-                                    <button class="btn btn--ghost" type="button" data-action="edit">Редагувати</button>
+                                    <a href="#" data-el="url">
+                                        <button class="btn btn--ghost" type="button"
+                                            data-action="edit">Редагувати</button>
+                                    </a>
                                     <button class="btn btn--danger" type="button" data-action="delete">Видалити</button>
                                 </div>
                             </div>
